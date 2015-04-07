@@ -2,4 +2,4 @@ Looked at the Zip Code Business Patterns dataset to familiarize myself with its 
 
 As an initial exercise, I plotted the distribution of unique businesses in each NAICS sub-category.  The histogram was highly skewed with several outliers - we can assume those are driven by the food and beverage and finance industries .  
 
-![](<a href="http://tinypic.com?ref=2rpg2vo" target="_blank"><img src="http://i62.tinypic.com/2rpg2vo.png" border="0" alt="Image and video hosting by TinyPic"></a>)
+![Histogram](http://postimg.org/image/4rfacvggz/)
