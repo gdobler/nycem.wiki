@@ -2,4 +2,4 @@ Looked at the Zip Code Business Patterns dataset to familiarize myself with its 
 
 As an initial exercise, I plotted the distribution of unique businesses in each NAICS sub-category.  The histogram was highly skewed with several outliers - we can assume those are driven by the food and beverage and finance industries which have 10s of thousands of unique businesses in NYC.  
 
-![small bus](https://github.com/gdobler/nycem/blob/master/images/small_bus_hist.png)
+![Histogram](https://github.com/gdobler/nycem/blob/master/images/small_bus_hist1.png)
