@@ -4,4 +4,4 @@ As an initial exercise, I plotted the distribution of unique businesses in each 
 
 ![Histogram](https://github.com/gdobler/nycem/blob/master/images/small_bus_hist1.png)
 
-blablabla![](https://github.com/gdobler/nycem/blob/master/images/biz%2Bzip%2Bsize.PNG)
+![](https://github.com/gdobler/nycem/blob/master/images/biz%2Bzip%2Bsize.PNG)
