@@ -1,0 +1,9 @@
+The following maps were generated using the Census Zip Code Business Patterns ([link](http://www.census.gov/econ/cbp/download/)) in 2012. The data was parsed to New York City zip codes and aggregate establishment count was considered. Within the total number of establishments, data was parsed into three strata: 0-49 employees, 50-249 employees, and 250+ employees. Unique industry counts were included in the data download if the group is interested in further analysis by industry.
+ 
+A dot density plot, where each dot represents 50 businesses, shows the distribution of small, medium, and large-sized establishments across all five boroughs. Unsurprisingly, nearly all dots plotted represent small businesses as a large majority of New Yorker's are employed in small businesses of less than 50 employees. Given the City's prioritization of small businesses under the Mayor's recent [Small Business First initiative](http://www1.nyc.gov/office-of-the-mayor/news/372-14/de-blasio-administration-small-business-first-initiative-reduce-regulatory), the merits of small business ownership and success cannot be ignored. 
+
+![](https://github.com/gdobler/nycem/blob/master/images/biz%2Bzip%2Bsize.PNG)
+
+When normalizing business sizes by total establishments, a choropleth reveals that all zip codes in New York are comprised of at least 70% small businesses. Clusters of small business activity is seen in the Lower East Side / East Village zip codes, as well as the majority of Southern Brooklyn, where percentages climb to the high 90s.
+
+![](https://github.com/gdobler/nycem/blob/master/images/biz%2Bzip%2Bsize%2Bnorm.PNG)
