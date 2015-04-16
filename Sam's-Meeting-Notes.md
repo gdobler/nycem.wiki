@@ -58,3 +58,51 @@ security issues:
 will have to make symbolic links from my directory to the secure data. structure like ln -s path data
 
 begin time series analysis
+
+##4/14
+Sick
+
+##4/16
+use pandas to easily view rows of data
+
+import pandas as pd
+
+df = pd.read_csv(“Hist_Bus_2014.csv”)
+
+df.head() #gives top 5 rows
+
+df.head(x) # gives top 10 rows
+
+list(df.columns) #names the columns
+
+df.dtypes #types of data for each column
+
+df.describe() #like summary in R
+
+df1 = df[df[“INDFRM”] == 1] # creates new data frame where INDFRM equals 1
+
+df2 = df[df[“INDFRM”] == 2]
+
+# df1 is the data for small businesses (we think)
+
+df[“INDFRM”].value_counts() # tells you how many of each value there are
+
+df[“EMPSDT”].describe(percentiles = [.05,.25,.5,.75,.95]) #gives the value for each percentile input
+
+pandas resource http://pandas.pydata.org/pandas-docs/version/0.15.2/10min.html
+
+Kevin Sheppard http://www.kevinsheppard.com/images/0/09/Python_introduction.pdf 
+
+for github (to make your changes shared):
+
+navigate to nycem folder
+
+git add .
+
+git commit -m “message”
+
+git push
+
+to get other users’ changes:
+
+git pull
