@@ -10,4 +10,4 @@ As seen in the first trial of four clusters, even with no spatial constraints th
 
 A second plot with six clusters appears favorable as many of the larger clusters, such as Upper Manhattan and Southern Brooklyn, become differentiated according to smaller variations in composition. These variations between the four and six-means clusters could be analyzed further to determine why singular zip codes exhibit varied features amidst a larger cluster.
 
-Update: The legends have been updated to reflect the centroid of each cluster. It is important to note that these centroids are not contained within the data set but are instead the mean of the features within the cluster. As such, the centroid of each cluster provides a profile that is the average of all the cluster's business compositions.
+Update: The legends have been updated to reflect the centroid of each cluster. It is important to note that these centroids are not contained within the data set but are instead the mean of the features within the cluster. As such, the centroid of each cluster provides a profile that is the average of the cluster's business compositions.
