@@ -81,9 +81,7 @@ df.describe() #like summary in R
 
 df1 = df[df[“INDFRM”] == 1] # creates new data frame where INDFRM equals 1
 
-df2 = df[df[“INDFRM”] == 2]
-
-# df1 is the data for small businesses (we think)
+df2 = df[df[“INDFRM”] == 2] # df1 is the data for small businesses (we think)
 
 df[“INDFRM”].value_counts() # tells you how many of each value there are
 
