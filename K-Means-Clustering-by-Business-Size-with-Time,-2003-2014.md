@@ -9,11 +9,13 @@ SMALL:
 Full clustering report of small business presence over time located [here](https://github.com/gdobler/nycem/blob/master/images/zbp_2003_2012_clustering/small_clustered.pdf).
 
 MID-SIZE:
+
 ![](https://github.com/gdobler/nycem/blob/master/images/zbp_2003_2012_clustering/mid%2B03%2B12clusters.png)
 
 Full clustering report of mid-size business presence over time located [here](https://github.com/gdobler/nycem/blob/master/images/zbp_2003_2012_clustering/mid_clustered.pdf).
 
 LARGE:
+
 ![](https://github.com/gdobler/nycem/blob/master/images/zbp_2003_2012_clustering/large%2B03%2B12%2Bclusters.png)
 
 Full clustering report of mid-size business presence over time located [here](https://github.com/gdobler/nycem/blob/master/images/zbp_2003_2012_clustering/large_clustered.pdf)
