@@ -110,7 +110,9 @@ Long term goal is to understand small business (employees < 50) in low income ar
 
 Looking at REFUSA we see that offices of physicians and lawyers are the top two. We are unsure that we want to include these as small businesses. 
 
-Next step: Columns - Counts of business type, aggregate revenues, employee counts
+Next step: 
+* Columns - Counts of business type, aggregate revenues, employee counts
+* Compare zbp data and REFUSA data. Are they consistent with each other? If we group refusa data by zip code we can try to compare its values with zbp. This could potentially tell us how representative of the true population of businesses refusa data is. Ex: compare number of businesses in each zip code in refusa with number of businesses in each zip code of zbp
 
 for sales per employee: what if we eliminate companies with over 50 employees first and then do the analysis for each business type
 
