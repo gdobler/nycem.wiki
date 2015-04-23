@@ -10,3 +10,5 @@ Grouping by business type for one year, one notices that medical practices are t
 **Figure 2**
 
 
+![Avg. Sales Per Employee By Industry](https://github.com/gdobler/nycem/blob/master/images/sales_per_employee_byindustry.png)
+
