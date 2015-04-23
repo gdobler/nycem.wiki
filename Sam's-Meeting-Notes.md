@@ -104,3 +104,33 @@ git push
 to get other users’ changes:
 
 git pull
+
+##4/23
+Long term goal is to understand small business (employees < 50) in low income areas
+
+Looking at REFUSA we see that offices of physicians and lawyers are the top two. We are unsure that we want to include these as small businesses. 
+
+Next step: Columns - Counts of business type, aggregate revenues, employee counts
+
+for sales per employee: what if we eliminate companies with over 50 employees first and then do the analysis for each business type
+
+where are these businesses? manhattan seems to skew the data
+
+how do we account for franchises?
+
+to use plotting in shell (functionality doesn’t seem to work right now. need to email Foued):
+*ssh -X [shell login]
+*ssh -X compute
+
+to create a python file in home directory in shell have to use vim editor
+
+vi filename (opens file in vim editor)
+
+escape :wq enter (leaves vim editor and saves)
+
+[list of vim commands](http://www.radford.edu/~mhtay/CPSC120/VIM_Editor_Commands.htm)
+
+for presentation:
+*talk about what makes a small business. is it employee counts? revenue? what indicators are important?
+*Where is the project heading? 
+*What have we done so far? 
