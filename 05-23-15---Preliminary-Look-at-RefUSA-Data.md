@@ -4,3 +4,5 @@ We started to take a preliminary look at the data in the RefUSA dataset.  The fo
 
 
 ![Business Type](https://github.com/gdobler/nycem/blob/master/images/types_of_business.png)
+
+Grouping by business type for one year, one notices that medical practices are the biggest cohort by far.  This might be a concern as small law and medical practices are exactly that, practices instead of small businesses.  If these businesses can be categorized as small businesses, then we have to consider every freelancer that has a C-Corp for his freelance gigs.  Something to take into consideration.  
