@@ -1,4 +1,4 @@
-![sales avg.  ](https://github.com/gdobler/nycem/blob/master/images/sales_vol_avg.png)We started to take a preliminary look at the data in the RefUSA dataset.  The following are some interesting observations that we might want to keep into consideration as we curate this dataset to fit our "definition" of a small business.  
+We started to take a preliminary look at the data in the RefUSA dataset.  The following are some interesting observations that we might want to keep into consideration as we curate this dataset to fit our "definition" of a small business.  
 
 **Figure 1**
 
@@ -17,7 +17,7 @@ This is a breakdown of sales volume per employee across industries.  Surprised t
 **Figure 3**
 
 
-![sales](https://github.com/gdobler/nycem/blob/master/images/sales_vol_avg.png)
+![sales avg.  ](https://github.com/gdobler/nycem/blob/master/images/sales_vol_avg.png)
 
 Average sales across all industries overtime.  Not as informative if were to split it out.  Not sure if growth in this case is significant.  
 
