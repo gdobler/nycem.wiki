@@ -1,4 +1,4 @@
-We started to take a preliminary look at the data in the RefUSA dataset.  The following are some interesting observations that we might want to keep into consideration as we curate this dataset to fit our "definition" of a small business.  
+![sales avg.  ](https://github.com/gdobler/nycem/blob/master/images/sales_vol_avg.png)We started to take a preliminary look at the data in the RefUSA dataset.  The following are some interesting observations that we might want to keep into consideration as we curate this dataset to fit our "definition" of a small business.  
 
 **Figure 1**
 
@@ -15,4 +15,12 @@ Grouping by business type for one year, one notices that medical practices are t
 This is a breakdown of sales volume per employee across industries.  Surprised that the highest performing business type are Petrol Stations and refineries versus finance.  I wonder if large conglomerates that are oil based are being included in this summary.  
 
 **Figure 3**
+
+
+![sales](https://github.com/gdobler/nycem/blob/master/images/sales_vol_avg.png)
+
+Average sales across all industries overtime.  Not as informative if were to split it out.  Not sure if growth in this case is significant.  
+
+**Figure 4**
+
 
