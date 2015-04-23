@@ -119,8 +119,8 @@ where are these businesses? manhattan seems to skew the data
 how do we account for franchises?
 
 to use plotting in shell (functionality doesn’t seem to work right now. need to email Foued):
-*ssh -X [shell login]
-*ssh -X compute
+* ssh -X [shell login]
+* ssh -X compute
 
 to create a python file in home directory in shell have to use vim editor
 
