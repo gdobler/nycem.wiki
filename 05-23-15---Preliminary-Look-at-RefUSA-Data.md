@@ -24,3 +24,9 @@ Average sales across all industries overtime.  Not as informative if were to spl
 **Figure 4**
 
 
+![sales volumen](https://github.com/gdobler/nycem/blob/master/images/figure_1_luna.jpeg)
+
+This is a histogram of sales volume and the number of businesses in each bin.  I filtered out all businesses that fall out of 90% percentile as they skew the histogram too much.  The largest bin in the histogram is the in $500k per year revenue range.  This would make sense.
+
+
+
