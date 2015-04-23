@@ -131,6 +131,6 @@ escape :wq enter (leaves vim editor and saves)
 [list of vim commands](http://www.radford.edu/~mhtay/CPSC120/VIM_Editor_Commands.htm)
 
 for presentation:
-*talk about what makes a small business. is it employee counts? revenue? what indicators are important?
-*Where is the project heading? 
-*What have we done so far? 
+* talk about what makes a small business. is it employee counts? revenue? what indicators are important?
+* Where is the project heading? 
+* What have we done so far? 
