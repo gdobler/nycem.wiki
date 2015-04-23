@@ -12,3 +12,7 @@ Grouping by business type for one year, one notices that medical practices are t
 
 ![Avg. Sales Per Employee By Industry](https://github.com/gdobler/nycem/blob/master/images/sales_per_employee_byindustry.png)
 
+This is a breakdown of sales volume per employee across industries.  Surprised that the highest performing business type are Petrol Stations and refineries versus finance.  I wonder if large conglomerates that are oil based are being included in this summary.  
+
+**Figure 3**
+
