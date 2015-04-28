@@ -136,3 +136,22 @@ for presentation:
 * talk about what makes a small business. is it employee counts? revenue? what indicators are important?
 * Where is the project heading? 
 * What have we done so far? 
+
+##4/28
+Try: 
+* pluto data has column “ComArea”, “UnitsRes”, etc. See if there are spaces where refusa does not have data that pluto says should have data. 
+* also compare with zbp to see if they match as well. Can also check the distribution of naics codes
+
+Greg and Tim meeting last week:
+* people had different interests
+* they are interested in viz tools and clustering (I will start looking into creating maps in d3)
+* we should know by the end of the week what they want to know from these maps
+
+Going forward:
+* Focus on mapping.
+* Tie together all our datasets (zbp, refusa, census, maybe pluto?)
+* develop a clustering function that takes in two datasets:
+** a spatial dataset (zip codes or census tracts) to cluster on
+** refusa data that gives information about these spatial areas
+* For arcmap clusters plot timeseries for each cluster
+* Need to email Awais (for market value) and Rosemary (for refusa info: why so many physicians)
