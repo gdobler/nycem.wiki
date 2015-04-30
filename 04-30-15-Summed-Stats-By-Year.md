@@ -1,0 +1,1 @@
+![](https://github.com/gdobler/nycem/blob/master/images/Summed%20stats%20by%20year.csv)
