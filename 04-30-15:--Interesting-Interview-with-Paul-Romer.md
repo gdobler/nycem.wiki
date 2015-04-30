@@ -1,0 +1,1 @@
+Can be found [here](http://paulromer.net/interview-on-urbanization-charter-cities-and-growth-threory/).  I encourage you to read it from the "big picture" perspective.  I agree with his point on urbanization, which is relevant to this capstone and to CUSP in general.  
