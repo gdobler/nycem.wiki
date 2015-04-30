@@ -155,3 +155,9 @@ Going forward:
 ** refusa data that gives information about these spatial areas
 * For arcmap clusters plot timeseries for each cluster
 * Need to email Awais (for market value) and Rosemary (for refusa info: why so many physicians)
+
+##4/30
+Next steps:
+* Compare trends from zbp to trends in refusa. 
+* Each of us needs to look at 5 industries to analyze. Look at sales per employee and other measures. Look at how they change by location and other ideas you may have
+* Bring in census data to look at businesses in areas with low income households (median income < 55k) 
