@@ -161,3 +161,8 @@ Next steps:
 * Compare trends from zbp to trends in refusa. 
 * Each of us needs to look at 5 industries to analyze. Look at sales per employee and other measures. Look at how they change by location and other ideas you may have
 * Bring in census data to look at businesses in areas with low income households (median income < 55k) 
+* Need to redo clusters so normalization is done on each zip code instead of each year. Once this is done we can plot these clusters in a time series. 
+
+Notes from presentation:
+* Many students seemed to think employee count was all you needed to classify a business as small. I disagree with this 
+* Some students believe that businesses like dentists and physicians can still be considered small. It is possible that we should include some of these companies as small business. This means we need to determine what qualifies as a small business for each industry. Some combination of employees and sales volume should be considered. 
