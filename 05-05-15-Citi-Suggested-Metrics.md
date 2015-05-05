@@ -32,3 +32,6 @@ For each borough, zip code, census tract and neighborhood (seems like CUSP alrea
 * Number of business who own vs. rent their space
 * Number of home-based businesses (is this knowable?)
 * Number of “LMI” businesses
+
+district level data tool that Citi sent: 
+http://www.mydistrictdata.com/
