@@ -166,3 +166,19 @@ Next steps:
 Notes from presentation:
 * Many students seemed to think employee count was all you needed to classify a business as small. I disagree with this 
 * Some students believe that businesses like dentists and physicians can still be considered small. It is possible that we should include some of these companies as small business. This means we need to determine what qualifies as a small business for each industry. Some combination of employees and sales volume should be considered. 
+
+##5/5
+In zip code business patterns totals there is payroll info. need to compare to refusa
+
+Next steps:
+* See which kinds of businesses have most 0’s for sales volume. 
+* Compare total employees and sales volume counts in refusa and zbp aggregated at zip code level
+* at neighborhood level: number of businesses in buckets of employee count, number of businesses older than 5 years (businesses that appear in every year of refusa), number of businesses by naics code, number of businesses by sales revenue, business by owner info sex/race (may be impossible), number of businesses that own or lease the space, number of home based businesses (also hard), number of lmi (low median income) businesses (low income < 55k for household)
+* in master dataset need to aggregate values to different spatial granularity (block, block group, tract, zip code)
+* After creating master dataset compare small businesses in low income areas vs non low income areas
+
+Could try to find women/minority owned businesses (Julia knows how to get this data)
+
+paper due thursday:
+* use blog posts
+* compare employee counts in refusa and zbp by bins. also plot difference vs business size. 
