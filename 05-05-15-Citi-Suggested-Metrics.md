@@ -1,14 +1,8 @@
 Below is the “LMI” criteria that Citi Community Development is bound to:
-
- 
-
-*        An individual is considered “low-to-moderate income” (LMI) if his or her household income is $55,113 or below ,which is less than 80% of the New York-Jersey City-White Plains, NY-NJ Metropolitan Statistical Areas (MSA code 35614) Federal Financial Institutions Examination Council (FFIEC) estimated 2014 Median Family Income of $68,900.
-
-*        A small business meets the “economic development” criteria if it earns $1 million or less in annual gross revenue AND one of the following two criteria is also true:
-
-**   the business supports permanent job creation/retention/improvement for low-to- moderate (LMI) income individuals
-
-**   the business is located in a low-to-moderate (LMI) income census tract, or in a government-targeted redevelopment area.
+* An individual is considered “low-to-moderate income” (LMI) if his or her household income is $55,113 or below ,which is less than 80% of the New York-Jersey City-White Plains, NY-NJ Metropolitan Statistical Areas (MSA code 35614) Federal Financial Institutions Examination Council (FFIEC) estimated 2014 Median Family Income of $68,900.
+* A small business meets the “economic development” criteria if it earns $1 million or less in annual gross revenue AND one of the following two criteria is also true:
+** the business supports permanent job creation/retention/improvement for low-to- moderate (LMI) income individuals
+** the business is located in a low-to-moderate (LMI) income census tract, or in a government-targeted redevelopment area.
 
 Of these last two criteria, the latter is much clearer to implement than the former.
 
