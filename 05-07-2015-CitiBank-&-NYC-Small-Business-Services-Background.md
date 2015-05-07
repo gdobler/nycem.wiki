@@ -1,0 +1,3 @@
+Interesting nugget [here](http://www.nyc.gov/html/sbs/html/pr/2015_04_20_IBI.shtml?&ref_url=index.html&ref=Home) on Citi and the SBS's collaboration to improve awareness of available (free!) small business programs.
+
+"Announced in May 2014 and supported by a $250,000 contribution from Citi, the Immigrant Business Initiative is a public/private partnership that works with community-based organizations to provide tailored business services in Spanish, Chinese, Korean, Russian, and Haitian-Creole, to meet the specific needs of diverse communities of immigrant entrepreneurs."
