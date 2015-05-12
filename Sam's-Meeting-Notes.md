@@ -194,3 +194,5 @@ Discussed our newest map comparing Refusa and zbp employee counts:
 Thursday would be a good day for d3 demo
 
 department of finance has all building transactions. we could try to tie in this data or try to learn about trends near small businesses 
+
+data: http://www1.nyc.gov/site/finance/taxes/property-rolling-sales-data.page
