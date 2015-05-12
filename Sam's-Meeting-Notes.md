@@ -182,3 +182,15 @@ Could try to find women/minority owned businesses (Julia knows how to get this d
 paper due thursday:
 * use blog posts
 * compare employee counts in refusa and zbp by bins. also plot difference vs business size. 
+
+##5/12
+Discussed our newest map comparing Refusa and zbp employee counts:
+* zbp is a survey that is then projected. zbp could get underreporting from low income areas
+* refusa could be more accurate. 
+* there are weird pockets in the map that refusa has much higher counts. the areas appear to be low income areas.
+* it is possible that their employee counts are considering different values. maybe one of them counts part time employees and the other doesn’t. 
+* we should look at establishment count as well. there shouldn’t be any confusion about what an establishment is. 
+
+Thursday would be a good day for d3 demo
+
+department of finance has all building transactions. we could try to tie in this data or try to learn about trends near small businesses 
