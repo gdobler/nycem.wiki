@@ -196,3 +196,10 @@ Thursday would be a good day for d3 demo
 department of finance has all building transactions. we could try to tie in this data or try to learn about trends near small businesses 
 
 data: http://www1.nyc.gov/site/finance/taxes/property-rolling-sales-data.page
+
+##5/27
+Going forward we will be meeting on Wednesday’s at 9AM
+
+We had issues with the server today. ipython notebook didn’t work. 
+
+We need to determine which metrics to include in our database. The list suggested by Citi can be a starting point: https://github.com/gdobler/nycem/wiki/05-05-15-Citi-Suggested-Metrics
