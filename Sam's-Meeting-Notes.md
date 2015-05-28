@@ -203,3 +203,14 @@ Going forward we will be meeting on Wednesday’s at 9AM
 We had issues with the server today. ipython notebook didn’t work. 
 
 We need to determine which metrics to include in our database. The list suggested by Citi can be a starting point: https://github.com/gdobler/nycem/wiki/05-05-15-Citi-Suggested-Metrics
+
+##5/28
+Ben’s trash viz
+
+import cartodb into html. need to research how to use it as well as leaflet within js files. could do everything in d3 if we choose to. also look at mapbox, it could be better if our data is too large for cartodb. I would like to look around before we decide how to do it. 
+
+Ben is sharing his source code with us
+
+Chris Whong has done some good work we can try to learn from:
+http://chriswhong.com/
+https://github.com/chriswhong
