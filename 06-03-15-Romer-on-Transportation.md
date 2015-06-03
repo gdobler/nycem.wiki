@@ -1,0 +1,1 @@
+A [succinct blog post](http://paulromer.net/talkin-bout-the-revolution/) on transportation.  Note Paul's discussion of what comprises economic inefficiency.  
