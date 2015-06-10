@@ -214,3 +214,6 @@ Ben is sharing his source code with us
 Chris Whong has done some good work we can try to learn from:
 http://chriswhong.com/
 https://github.com/chriswhong
+
+##6/10
+
