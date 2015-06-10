@@ -217,3 +217,44 @@ https://github.com/chriswhong
 
 ##6/10
 
+Data Tasks: (TJ & JMS)
+
+First map out difference between file types (rh vs. sa vs. f vs. fa) then pull NY QWI files for Q4 2014 from [here](http://lehd.ces.census.gov/pub/).
+
+Using the following columns, create a unified NYC data set (isolating NYC census tracts) which includes the following columns and status flags:
+
+periodicity   C              1       Periodicity of report
+seasonadj     C              1       Seasonal Adjustment Indicator
+geo_level     C              1       Group: Geographic level of aggregation
+geography     C              8       Group: Geography code
+ind_level     C              1       Group: Industry level of aggregation
+industry      C              5       Group: Industry code
+ownercode     C              3       Group: Ownership group code
+sex           C              1       Group: Gender code
+agegrp        C              3       Group: Age group code (WIA)
+race          C              2       Group: race
+ethnicity     C              2       Group: ethnicity
+firmage       C              1       Group: Firm Age group
+firmsize      C              1       Group: Firm Size group
+year          N              3       Time: Year
+quarter       N              3       Time: Quarter
+HirA          N              8       Hires All: Counts
+HirN          N              8       Hires New: Counts
+FrmJbGnS      N              8       Firm Gain stable jobs: Counts
+FrmJbLsS      N              8       Firm Loss stable jobs: Counts
+FrmJbCS       N              8       Firm stable jobs change: Net Change
+EarnS         N              8       Employees stable jobs: Average monthly earnings
+EarnHirAS     N              8       Hires All stable jobs: Average monthly earnings
+EarnHirNS     N              8       Hires New stable jobs: Average monthly earnings
+EarnSepS      N              8       Separations stable jobs: Average monthly earnings
+Payroll       N              8       Total quarterly payroll: Sum
+
+Front-End Tasks: (KRL & SP)
+
+Meet over the week to discuss MapBox documentation and any work samples of comparable d3.js work.
+
+Metric Tasks: (JMS)
+
+Review academic research from TS and pull useful success/failure metrics for consideration next week.
+
+JMS to devise a project schedule for now through July 24th. 
