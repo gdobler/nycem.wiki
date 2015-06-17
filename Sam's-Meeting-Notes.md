@@ -258,3 +258,14 @@ Metric Tasks: (JMS)
 Review academic research from TS and pull useful success/failure metrics for consideration next week.
 
 JMS to devise a project schedule for now through July 24th. 
+
+##6/17
+Just use census tract polygons. It is what Citi requested and is a much smaller dataset. 
+
+What is our moneyplot/punchline? How can we measure success, especially in LMI areas? For a given region and time, what is the probability that a specific type of business survives for three more years? 
+
+From QWI we can get tenure information. From there we can see the distribution in each census tract. From there we can compare LMI census tracts to other census tracts to see if there is any difference. Possibly do clustering analysis as well. 
+
+For visualization we can have the user select the attribute they want to visualize. Then the visualization shows the years available for that attribute and the user can select the years they want to look at. A hover tool can show the time series for an individual census tract. 
+
+Once we have our final dataset we may do some statistical modeling to determine which attributes contribute most to successful business in an area. We can also narrow this analysis to LMI businesses. 
