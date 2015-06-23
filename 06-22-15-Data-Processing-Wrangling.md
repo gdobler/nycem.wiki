@@ -8,9 +8,6 @@ After merging the NAICS codes, we proceeded to append the shapefile polygons for
 
 In its current form, this dataframe contains over 150 thousand observations for each year between 2010 and 2014 and with the inclusion of the polygon points, is too large to convert into a geojson file.  To work around this issue, we decided to create hierarchy of directories based on the NAISC, PNATITL, and SICD codes.  This will keep our Mapbox visualization from having to load and parse an extremely large file which can be too expensive for the front-end.  
 
-For example, mobile food trucks would fall into the following hierarchical directory structure: 
+For example, mobile food trucks would fall into the following hierarchical directory structure: ~/2010/ACCOMMODATION AND FOOD SERVICES/MOBILE FOOD SVCS.  Another example would be vocational computer training courses: ~/2010/EDUCATIONAL SERVICES/COMPUTER TRAINING.  Again, the hierarchy of data is first the year, NAICS, SICD, followed by the geojson file for SICD code.  
 
 ***
-
-
-2010/ACCOMMODATION AND FOOD SERVICES/MOBILE FOOD SVCS
