@@ -6,4 +6,11 @@ The resulting dataframe (df) provides us with a hierarchy of summary statistics 
 
 After merging the NAICS codes, we proceeded to append the shapefile polygons for the census tract linked to each NAICS-PNATIL-SICD combination.  The first step was reading the NYC census tract shapefiles using GeoPandas.  The dataframe loaded via GeoPandas contained the borough and census tract code for each polygon; these two attributes were used to append the polygon points.  
 
-In its current form, this dataframe contains over 150 thousand observations and with the inclusion of the polygon points, is too large to convert into a geojson file. 
+In its current form, this dataframe contains over 150 thousand observations for each year between 2010 and 2014 and with the inclusion of the polygon points, is too large to convert into a geojson file.  To work around this issue, we decided to create hierarchy of directories based on the NAISC, PNATITL, and SICD codes.  This will keep our Mapbox visualization from having to load and parse an extremely large file which can be too expensive for the front-end.  
+
+For example, mobile food trucks would fall into the following hierarchical directory structure: 
+
+***
+
+
+2010/ACCOMMODATION AND FOOD SERVICES/MOBILE FOOD SVCS
