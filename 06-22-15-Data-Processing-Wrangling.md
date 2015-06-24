@@ -10,4 +10,22 @@ In its current form, this dataframe contains over 150 thousand observations for 
 
 For example, mobile food trucks would fall into the following hierarchical directory structure: ~/2010/ACCOMMODATION AND FOOD SERVICES/MOBILE FOOD SVCS.  Another example would be vocational computer training courses: ~/2010/EDUCATIONAL SERVICES/COMPUTER TRAINING.  Again, the hierarchy of data is first the year, NAICS, SICD, followed by the geojson file for SICD code.  
 
+The geojson files contains polygon points for each census tract but also other attributes specific to that business category in that area.  The following is a list of all attributes and their definitions:
+
+* SLSVDT_SUM: Aggregate sales volume for specific business type in census tract 
+* SLSVDT_MED: Median sales volume for specific business type in census tract 
+* EMPSDT_SUM: Aggregate number of employees for specific business type in census tract 
+* EMPSDT_MED: Median number of employees per business for specific business type in census tract 
+* count_SUM: Number of businesses to fall in specific business type in census tract
+* Shape_Area: Area of census tract in square feet 
+* Geo_COUNTY: Borough/county code 
+* SHP_BOROUGH: Borough/county name 
+* SHP_CENSUS_TRACT: census tract number 
+* NTAName: Neighborhood name
+* NAICS_LABEL: North American Industry Classification System code 
+* PNACODE: Primary NAICS code 
+* PNATITL: Primary NAICS Title label 
+* PRMSIC: Standard Industrial Classification code 
+* SICD: Standard Industrial Classification 
+* lmi_ct: Median Household Income from ACS-5 Year (07-11) 
 ***
