@@ -269,3 +269,12 @@ From QWI we can get tenure information. From there we can see the distribution i
 For visualization we can have the user select the attribute they want to visualize. Then the visualization shows the years available for that attribute and the user can select the years they want to look at. A hover tool can show the time series for an individual census tract. 
 
 Once we have our final dataset we may do some statistical modeling to determine which attributes contribute most to successful business in an area. We can also narrow this analysis to LMI businesses. 
+
+##6/24
+Need to incorporate LODES data into our database. May need to integrate for census tract. Need to see what columns are available. Can incorporate it with kenny’s data to see if it matches refusa and census data. 
+
+Kenny needs to create a data dictionary. 
+
+We should have a map of which census tracts are low median income. 
+
+Include summary of previous work until now including who did what. Include schedule for going forward. 
