@@ -35,3 +35,11 @@ Our final deliverable will be an interactive map of New York City displaying the
 So far we have experimented with Mapbox Studio to familiarize ourselves with its basic functionality. Now we are learning how to use Mapbox.js to incorporate javascript functionality. We need to learn how to create layers based on our geoJSON data and how to query that data.
 
 # Next Steps
+
+During recent several weeks, we are paying attention to the QWI datasets in order to get much more information. After figuring out what expressed by the column names, pulling out some of the columns and unifying them according to the census tract, we decided to jump out of the QWI datasets since there are not very much meaningful information we can extract from them.
+
+From the perspective of data integration and analysis, we are trying to dig for information from the datasets of LODES, we plan to incorporate LODES data into our database. And it may need to be integrated for census tract after we check out what columns are available and helpful. We’ll also incorporate the data with datasets we worked out previously to see if it is matched with the refUSA and Census data. A data dictionary will be generated to make it legible. Once we have our final dataset we may do some statistical modeling to determine which attributes contribute most to successful business in an area. We can also narrow this analysis to LMI businesses.
+
+From the perspective of data visualization, we are going to make it available for user to select the attributes they want to visualize. Then the data visualization shows the years available for those attributes and the user can select the years they want to have a look. And a hover tool can show the time series for an individual census tract. Also we are formulating a map showing which census tracts are holding low median income to support the further analysis.
+
+According to our task management schedule, we are expected to complete all the targets one week before the final presentation and make it one week available for us to finish the report, do the general reviewing and revising. Also, we’ll prepare for the final presentation especially Q&As within the last week before July 24th.
