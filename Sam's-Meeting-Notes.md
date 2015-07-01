@@ -278,3 +278,18 @@ Kenny needs to create a data dictionary.
 We should have a map of which census tracts are low median income. 
 
 Include summary of previous work until now including who did what. Include schedule for going forward. 
+
+##7/1
+Do we want the option to select several years for out map? we should also have ALL options so you can see stats for entire industry and not need to be as specific
+
+To copy a directory from shell to local desktop:
+scp -r user@your.server.example.com:/path/to/foo /home/user/Desktop/
+recursively adds all files from that directory and puts it in Desktop
+
+what other attributes do we want to add from acs? race -> percent minority. age -> percent between 25-35. household value. population.
+
+aggregated files. one with just a total aggregation. Others can be added as well that have filtered out certain businesses (ex: only businesses with <100 employees). 
+
+Lodes data: has data for each census block and naics code.
+
+revisit comparing refusa and zbp. need to see how similar they are within naics codes. 
