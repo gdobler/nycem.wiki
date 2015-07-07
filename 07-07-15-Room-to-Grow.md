@@ -1,0 +1,1 @@
+Interesting [blog post](http://libertystreeteconomics.newyorkfed.org/2015/07/will-silicon-alley-be-the-next-silicon-valley.html#.VZvO5vlVhBd) from our friends at the FRBNY.  Spoiler: NYC is still a piker in tech.
