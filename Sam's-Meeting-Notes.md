@@ -293,3 +293,14 @@ aggregated files. one with just a total aggregation. Others can be added as well
 Lodes data: has data for each census block and naics code.
 
 revisit comparing refusa and zbp. need to see how similar they are within naics codes. 
+
+##7/15
+mapping ideas:
+-add ‘no industry selected’ to sidebar when no census tracts
+-add styling to show when a button is clicked. right now you cannot see this. 
+-add styling to clean up dropdown menus
+-add attributes
+-change polygon color to semi transparent red (or other brighter color)
+-add clustering to popup. make an option to click to see other similar census tracts
+-show LMI button. it could add color to all census tracts that qualify as LMI. 
+-need new data set that says what cluster each census is and if it is LMI
